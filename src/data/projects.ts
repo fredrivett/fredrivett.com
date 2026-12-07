@@ -48,6 +48,14 @@ export const projects: Project[] = [
     started: "2026-06",
   },
   {
+    name: "Sidetrack",
+    tagline: "The home for everything you get sidetracked by",
+    state: "live",
+    repo: "sidetrack",
+    url: "https://sidetrack.it",
+    started: "2026-05",
+  },
+  {
     name: "abode",
     tagline: "A self-organising place for all your digital stuff",
     state: "building",
