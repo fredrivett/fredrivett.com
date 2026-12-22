@@ -104,7 +104,7 @@ export const projects: Project[] = [
     tagline: "Minimalist, gesture-based habit app",
     state: "idle",
     repo: "blocks",
-    url: "https://blocks.fernoon.com",
+    url: "https://x.com/fredrivett/status/1485195525091741700",
     started: "2022-01",
   },
   {
